@@ -14,9 +14,15 @@ find_package(Curses REQUIRED)
 
 add_executable(linuxtnu
     src/main.c
+
+    # TUI
     src/cli/menu.c
     src/cli/system_info_view.c
+    src/cli/file_activity_view.c
+
+    # Core
     src/core/system_info.c
+    src/core/file_activity.c
 )
 
 target_include_directories(linuxtnu PRIVATE

@@ -1,11 +1,15 @@
-#include "system_info_view.h"
+
 #include <ncurses.h>
+
 #include "menu.h"
+#include "system_info_view.h"
+#include "file_activity_view.h"
 
 void menu_run(void)
 {
     const char *options[] = {
         "System Information",
+        "File Activity",
         "Applications & Packages",
         "System Tweaks",
         "Maintenance",
@@ -13,7 +17,7 @@ void menu_run(void)
         "Exit"
     };
 
-    int option_count = 6;
+    int option_count = 7;
     int selected = 0;
     int running = 1;
 
@@ -70,23 +74,28 @@ void menu_run(void)
                 {
                     running = 0;
                 }
-		 else if (selected == 0)
-{
-    system_info_view_show();
-}
-else
-{
-    clear();
+                else if (selected == 0)
+                {
+                    system_info_view_show();
+                }
+                else if (selected == 1)
+                {
+                    file_activity_view_show();
+                }
+                else
+                {
+                    clear();
 
-    printw("%s\n", options[selected]);
-    printw("------------------------------\n\n");
-    printw("This feature is not implemented yet.\n\n");
-    printw("Press any key to return...");
+                    printw("%s\n", options[selected]);
+                    printw("------------------------------\n\n");
+                    printw("This feature is not implemented yet.\n\n");
+                    printw("Press any key to return...");
 
-    refresh();
-    getch();
-}
-break;
+                    refresh();
+                    getch();
+                }
+
+                break;
 
             case 'q':
             case 'Q':
@@ -97,4 +106,3 @@ break;
 
     endwin();
 }
-
