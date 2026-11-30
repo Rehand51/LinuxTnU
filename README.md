@@ -34,7 +34,9 @@ A personal project to make Linux easier to use, manage, and understand.
 
 LinuxTnU is still in its early stages. I'm currently working on the initial project structure and terminal interface.
 
-The plan is to build a hybrid CLI and TUI application, allowing users to interact with LinuxTnU through both terminal commands and an interactive menu.
+The current plan is to build a hybrid CLI and TUI application, allowing users to interact with LinuxTnU through both terminal commands and an interactive menu.
+
+I'm currently learning how to use Cambalache and GTK so I can implement this app to have GUI and I hope that would make it easier to use for everyone.
 
 Features and compatibility will be added gradually as development progresses.
 
