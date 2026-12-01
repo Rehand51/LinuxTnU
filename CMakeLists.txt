@@ -1,4 +1,3 @@
-
 cmake_minimum_required(VERSION 3.16)
 
 project(LinuxTnU
@@ -19,10 +18,14 @@ add_executable(linuxtnu
     src/cli/menu.c
     src/cli/system_info_view.c
     src/cli/file_activity_view.c
+    src/cli/package_manager_view.c
+    src/cli/system_tweaks_view.c
 
     # Core
     src/core/system_info.c
     src/core/file_activity.c
+    src/core/package_manager.c
+    src/core/system_tweaks.c
 )
 
 target_include_directories(linuxtnu PRIVATE

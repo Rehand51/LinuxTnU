@@ -1,9 +1,10 @@
-
 #include <ncurses.h>
 
 #include "menu.h"
 #include "system_info_view.h"
 #include "file_activity_view.h"
+#include "package_manager_view.h"
+#include "system_tweaks_view.h"
 
 void menu_run(void)
 {
@@ -53,48 +54,47 @@ void menu_run(void)
         switch (key)
         {
             case KEY_UP:
-                selected--;
-
-                if (selected < 0)
-                    selected = option_count - 1;
-
+                selected = (selected - 1 + option_count) % option_count;
                 break;
 
             case KEY_DOWN:
-                selected++;
-
-                if (selected >= option_count)
-                    selected = 0;
-
+                selected = (selected + 1) % option_count;
                 break;
 
             case '\n':
             case KEY_ENTER:
-                if (selected == option_count - 1)
+                switch (selected)
                 {
-                    running = 0;
-                }
-                else if (selected == 0)
-                {
-                    system_info_view_show();
-                }
-                else if (selected == 1)
-                {
-                    file_activity_view_show();
-                }
-                else
-                {
-                    clear();
+                    case 0:
+                        system_info_view_show();
+                        break;
 
-                    printw("%s\n", options[selected]);
-                    printw("------------------------------\n\n");
-                    printw("This feature is not implemented yet.\n\n");
-                    printw("Press any key to return...");
+                    case 1:
+                        file_activity_view_show();
+                        break;
 
-                    refresh();
-                    getch();
+                    case 2:
+                        package_manager_view_show();
+                        break;
+
+                    case 3:
+                        system_tweaks_view_show();
+                        break;
+
+                    case 6:
+                        running = 0;
+                        break;
+
+                    default:
+                        clear();
+                        printw("%s\n", options[selected]);
+                        printw("------------------------------\n\n");
+                        printw("This feature is not implemented yet.\n\n");
+                        printw("Press any key to return...");
+                        refresh();
+                        getch();
+                        break;
                 }
-
                 break;
 
             case 'q':
