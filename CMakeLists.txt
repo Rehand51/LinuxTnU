@@ -20,12 +20,14 @@ add_executable(linuxtnu
     src/cli/file_activity_view.c
     src/cli/package_manager_view.c
     src/cli/system_tweaks_view.c
+src/cli/maintenance_view.c
 
     # Core
     src/core/system_info.c
     src/core/file_activity.c
     src/core/package_manager.c
     src/core/system_tweaks.c
+src/core/maintenance.c
 )
 
 target_include_directories(linuxtnu PRIVATE

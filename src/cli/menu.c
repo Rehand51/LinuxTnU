@@ -5,7 +5,7 @@
 #include "file_activity_view.h"
 #include "package_manager_view.h"
 #include "system_tweaks_view.h"
-
+#include "maintenance_view.h"
 void menu_run(void)
 {
     const char *options[] = {
@@ -80,6 +80,10 @@ void menu_run(void)
                     case 3:
                         system_tweaks_view_show();
                         break;
+
+case 4:
+    maintenance_view_show();
+    break;
 
                     case 6:
                         running = 0;
