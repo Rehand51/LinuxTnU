@@ -81,9 +81,9 @@ void menu_run(void)
                         system_tweaks_view_show();
                         break;
 
-case 4:
-    maintenance_view_show();
-    break;
+                    case 4:
+                        maintenance_view_show();
+                        break;
 
                     case 6:
                         running = 0;
