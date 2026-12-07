@@ -1,7 +1,6 @@
 
 #include <ncurses.h>
 #include <stdio.h>
-
 #include "../core/system_info.h"
 #include "system_info_view.h"
 

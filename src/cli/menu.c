@@ -17,7 +17,7 @@ void menu_run(void)
         "Diagnostics",
         "Exit"
     };
-
+// Opsi opsi yang tersedia dalam menu
     int option_count = 7;
     int selected = 0;
     int running = 1;
@@ -44,7 +44,7 @@ void menu_run(void)
             if (i == selected)
                 attroff(A_REVERSE);
         }
-
+        //Navigasi menu
         printw("\nUse UP/DOWN to navigate, ENTER to select, Q to quit.");
 
         refresh();
@@ -97,7 +97,7 @@ void menu_run(void)
                         printw("Press any key to return...");
                         refresh();
                         getch();
-                        break;
+                        break; //Fitur belom di implementasikan
                 }
                 break;
 
