@@ -22,7 +22,6 @@ Makefile
 # Local configuration and secrets
 .env
 .env.*
-.vscode
 
 # Logs
 *.log
