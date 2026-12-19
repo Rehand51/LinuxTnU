@@ -54,5 +54,3 @@ Features and compatibility will be added gradually as development progresses.
 This project is licensed under the MIT License. See "LICENSE" (LICENSE) for details.
 
 ---
-
-## Built with C, Linux, a lot of curiosity and love.
