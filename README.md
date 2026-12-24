@@ -23,11 +23,15 @@ The first release provides a Debian package (".deb"), targeting Debian and Ubunt
 3. Open a terminal in the directory containing the downloaded package.
 4. Install it using:
 
-`sudo apt install ./linuxtnu-0.1.0-Linux.deb`
+```
+sudo apt install ./linuxtnu-0.1.0-Linux.deb
+```
 
 Alternatively, you can install it using "dpkg":
 
-`sudo dpkg -i linuxtnu-0.1.0-Linux.deb`
+```
+sudo dpkg -i linuxtnu-0.1.0-Linux.deb
+```
 
 For troubleshooting or additional installation information, check the release notes.
 
